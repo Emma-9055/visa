@@ -1,0 +1,43 @@
+{
+  "name": "schengen-visa-assistant",
+  "version": "2.0.0",
+  "description": "法国申根签证申请助手 — 材料准备、表格填写、预约抢号、流程管理",
+  "main": "dist/app.js",
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "dashboard": "tsx src/app.ts",
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "db:init": "tsx src/scripts/initDb.ts",
+    "monitor": "tsx src/scripts/runMonitor.ts",
+    "monitor:mock": "MOCK_MODE=true tsx src/scripts/runMonitor.ts",
+    "test:scraper": "tsx src/scripts/testScraper.ts"
+  },
+  "keywords": ["schengen", "visa", "france", "tlscontact", "appointment"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "better-sqlite3": "^9.2.2",
+    "puppeteer": "^21.7.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.7",
+    "zod": "^3.22.4",
+    "yaml": "^2.3.4",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^20.10.6",
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node-cron": "^3.0.11",
+    "@types/nodemailer": "^6.4.14",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,150 @@
+# 法国申根签证申请 — 个人配置文件
+# 复制此文件为 schengen-config.yaml 并填写真实信息
+# ⚠️ 请勿将 schengen-config.yaml 提交到 Git！
+
+# ===== 申请人信息 =====
+applicant:
+  name: "张三"                    # 中文姓名
+  name_en: "ZHANG SAN"            # 英文姓名（与护照一致，大写）
+  gender: male                    # male / female
+  birth_date: "1990-01-15"        # 出生日期
+  birth_place: "TIANJIN"          # 出生地（拼音）
+  nationality: "CHINESE"
+
+  # 护照信息
+  passport_number: "E12345678"
+  passport_issue_date: "2022-03-01"
+  passport_expiry_date: "2032-03-01"
+  passport_issue_place: "天津"
+
+  # 身份证
+  id_number: "120XXXXXXXXXXXXXXX"
+
+  # 联系方式
+  phone: "+86-13800138000"
+  email: "your@email.com"
+  address: "天津市XX区XX路XX号"
+
+  # 婚姻状况: single / married / divorced / widowed
+  marital_status: single
+
+  # 职业类型: employed / self_employed / student / retired / freelancer / unemployed
+  employment_type: employed
+
+  # 工作信息（在职人员填写）
+  employer: "某某科技有限公司"
+  employer_en: "XX Technology Co., Ltd."
+  employer_address: "天津市XX区XX路XX号"
+  employer_phone: "+86-22-XXXXXXXX"
+  job_title: "软件工程师"
+  job_title_en: "Software Engineer"
+  monthly_salary: 15000              # 月薪（人民币）
+  start_date: "2020-06-01"           # 入职日期
+
+  # 出行历史（有助于签证审批）
+  travel_history:
+    - country: "日本"
+      visa_type: "旅游签"
+      entry_date: "2024-03-15"
+      exit_date: "2024-03-22"
+    # - country: "美国"
+    #   visa_type: "B1/B2"
+    #   entry_date: "2023-08-01"
+    #   exit_date: "2023-08-15"
+
+# ===== 行程计划 =====
+trip:
+  depart_date: "2026-06-01"          # 出发日期
+  return_date: "2026-06-11"          # 返回日期
+  total_days: 10                     # 总天数
+
+  entry_country: "法国"              # 第一入境国
+  entry_city: "巴黎"                 # 入境城市
+
+  # 行程安排
+  countries:
+    - country: "法国"
+      cities: ["巴黎", "尼斯"]
+      days: 7
+    - country: "意大利"
+      cities: ["罗马"]
+      days: 3
+
+  # 逐日行程（可后续补充）
+  itinerary:
+    - date: "2026-06-01"
+      city: "巴黎"
+      activities: "抵达戴高乐机场，入住酒店，埃菲尔铁塔"
+    - date: "2026-06-02"
+      city: "巴黎"
+      activities: "卢浮宫，塞纳河游船"
+    - date: "2026-06-03"
+      city: "巴黎"
+      activities: "凡尔赛宫"
+    - date: "2026-06-04"
+      city: "巴黎"
+      activities: "蒙马特高地，圣心大教堂"
+    - date: "2026-06-05"
+      city: "尼斯"
+      activities: "TGV至尼斯，天使湾，老城"
+    - date: "2026-06-06"
+      city: "尼斯"
+      activities: "摩纳哥一日游"
+    - date: "2026-06-07"
+      city: "尼斯"
+      activities: "戛纳/埃兹小镇"
+    - date: "2026-06-08"
+      city: "罗马"
+      activities: "飞罗马，斗兽场，古罗马广场"
+    - date: "2026-06-09"
+      city: "罗马"
+      activities: "梵蒂冈，圣彼得大教堂"
+    - date: "2026-06-10"
+      city: "罗马"
+      activities: "许愿池，西班牙广场，购物"
+    - date: "2026-06-11"
+      city: "罗马"
+      activities: "返程"
+
+  # 预算（人民币）
+  budget:
+    flights: 6000
+    hotels: 8000
+    meals: 3000
+    transport: 2000
+    insurance: 200
+    visa_fee: 1200
+    other: 2000
+    total: 22400
+
+# ===== 预约设置 =====
+appointment:
+  # 首选 TLScontact 中心（可选多个，按优先级排列）
+  # 可选: BJS/SHA/GZH/CDU/SHE/WUH/JNA/CQG/SZN/CSA/HGH/KMG/SIA/NKG/FOC
+  preferred_centers:
+    - BJS    # 北京
+    - JNA    # 济南（备选）
+
+  # 可接受的预约日期范围
+  date_range:
+    start: "2026-04-01"
+    end: "2026-05-15"
+
+  # 可接受的时间段
+  time_preference:
+    start: "09:00"
+    end: "15:00"
+
+  # 是否接受优选时段（+380元/人）
+  accept_premium: false
+
+  # 自动检查间隔（秒），建议 300-600
+  check_interval_seconds: 300
+
+# ===== 通知设置 =====
+notification:
+  email: "your@email.com"
+  # phone: "+86-13800138000"         # 手机短信通知（可选）
+  enable_appointment_alerts: true     # 预约时段发现通知
+  enable_document_reminders: true     # 材料时效提醒
+  enable_phase_reminders: true        # 流程阶段提醒
